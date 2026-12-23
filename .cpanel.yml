@@ -1,0 +1,4 @@
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/joyjunio/public_html/
+    - /bin/cp -R *.html styles.css main.js robots.txt sitemap.xml images "$DEPLOYPATH"
